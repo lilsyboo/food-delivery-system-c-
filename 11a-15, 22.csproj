@@ -1,0 +1,664 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3CBB63FA-F618-4C08-9380-9C15D5432F42}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>_11a_15__22</RootNamespace>
+    <AssemblyName>11a-15, 22</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin.Designer.cs">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fav.Designer.cs">
+      <DependentUpon>Fav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IAdminable.cs" />
+    <Compile Include="IOrderable.cs" />
+    <Compile Include="Models\Admin.cs" />
+    <Compile Include="Models\Cart.cs" />
+    <Compile Include="Models\CartItem.cs" />
+    <Compile Include="Models\Customer.cs" />
+    <Compile Include="Models\DataManager.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogIn.Designer.cs">
+      <DependentUpon>LogIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home.Designer.cs">
+      <DependentUpon>Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Delivery.cs" />
+    <Compile Include="Models\Order.cs" />
+    <Compile Include="Models\Restaurant.cs" />
+    <Compile Include="Orders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Orders.Designer.cs">
+      <DependentUpon>Orders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="reg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="reg.Designer.cs">
+      <DependentUpon>reg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Restaurants.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Restaurants.Designer.cs">
+      <DependentUpon>Restaurants.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings.Designer.cs">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\User.cs" />
+    <Compile Include="SortResults.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SortResults.Designer.cs">
+      <DependentUpon>SortResults.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tracking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tracking.Designer.cs">
+      <DependentUpon>Tracking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="userdata.cs" />
+    <EmbeddedResource Include="Admin.resx">
+      <DependentUpon>Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fav.resx">
+      <DependentUpon>Fav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogIn.resx">
+      <DependentUpon>LogIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home.resx">
+      <DependentUpon>Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Orders.resx">
+      <DependentUpon>Orders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="reg.resx">
+      <DependentUpon>reg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Restaurants.resx">
+      <DependentUpon>Restaurants.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings.resx">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SortResults.resx">
+      <DependentUpon>SortResults.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tracking.resx">
+      <DependentUpon>Tracking.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SortResults.Designer.цс" />
+    <None Include="SortResults.цс">
+      <SubType>Form</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без име.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pizzeria-emblem-on-blackboard-pizza-logo-template-emblem-for-cafe-restaurant-or-food-delivery-service-free-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без 1име.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без 2име.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и3ме.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и3ме4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и3м3е4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и33м3е4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и33м33е4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и33м333е4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и33м3333е4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без 4име.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без 4им4е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без 4им34е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и56ме.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и2546ме.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\veg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и546ме.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pros.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\caprg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\оливие.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\капрезе1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\селгр1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\зелселгр1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\гр.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\шоп.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\овчливие.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м4547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без им7е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м45547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м455547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м7е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м57е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м4555547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м4555555457е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м45555547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м445555555457е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м455555547е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м44555555457е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\болора.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ара.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\фора.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\цацио.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\марецацио.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м4455555555457е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без и4м44555555555457е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\burger.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\burge1r.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\burge11r.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1111.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\111.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1burge11r.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_ilm3kxilm3kxilm3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\173329409626c0590a-0705-45b3-8020-b1b7d30e8109.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-917379644-612x612.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bedef65a825057d874d507533d33e651.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bba704ddbcd08f3f37c474c1dc75854c.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0642ab9073d7f3a63c4423a2a2913847.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\485d9a2e3c6cca42423781d4a5e07b64.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\485d9a2e3c6cca42423781d4a5e07b641.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wings10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mac10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Без им4е.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sssssssssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ssssssssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sssssssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sssssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ssssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sssake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sake.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\s11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aa1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaa11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aaaa4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\na.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\da.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
